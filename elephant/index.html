@@ -3,40 +3,139 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>الفيل فلابي | نموذج صفحة هبوط</title>
+<title>Flappy the Elephant — Baby GUND | نموذج صفحة هبوط</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
-<body>
+<body class="theme-elephant">
 <nav class="nav">
-  <span class="brand">صفحات هبوط</span>
+  <a class="brand" href="../index.html">صفحات هبوط</a>
   <div class="links"></div>
 </nav>
-<span class="badge">نموذج تجريبي</span>
+<div class="badge-row"><span class="badge">نموذج تجريبي</span></div>
+
+<header class="hero">
+  <div class="hero-text">
+    <span class="store-line">Baby GUND · يُباع أيضاً على Amazon</span>
+    <h1>Animated Flappy the Elephant</h1>
+    <p class="lede">فيل قطيفة بيلعب الغميضة ويغني لطفلك، وأذناه بتخفق مع الإيقاع.</p>
+    <div class="price-box">
+      <span class="price">$40</span>
+      <span class="price-note">السعر كما يظهر على موقع GUND الرسمي وقت إعداد النموذج · متوفر أيضاً على Amazon</span>
+    </div>
+    <div class="cta-row">
+      <button class="btn" data-modal-open="#demo-modal">زر طلب تجريبي</button>
+      <a class="btn ghost" href="https://gund.com/products/animated-flappy-the-elephant" target="_blank" rel="noopener">صفحة المنتج على GUND</a>
+    </div>
+  </div>
+  <figure class="hero-art">
+    <div class="art-frame">
+      <svg viewBox="0 0 320 240" role="img" aria-label="رسم توضيحي لفيل قطيفة">
+        <rect width="320" height="240" rx="12" fill="#fce7f3"/>
+        <ellipse cx="160" cy="208" rx="110" ry="12" fill="#fbcfe8"/>
+        <!-- ears -->
+        <ellipse cx="96" cy="110" rx="42" ry="52" fill="#cbd5e1"/>
+        <ellipse cx="224" cy="110" rx="42" ry="52" fill="#cbd5e1"/>
+        <ellipse cx="100" cy="112" rx="26" ry="34" fill="#f9a8d4"/>
+        <ellipse cx="220" cy="112" rx="26" ry="34" fill="#f9a8d4"/>
+        <!-- body -->
+        <ellipse cx="160" cy="160" rx="58" ry="48" fill="#e2e8f0"/>
+        <!-- head -->
+        <circle cx="160" cy="100" r="46" fill="#e2e8f0"/>
+        <!-- trunk -->
+        <path d="M160 108 q-4 34 10 46 q10 8 18 0" fill="none" stroke="#cbd5e1" stroke-width="18" stroke-linecap="round"/>
+        <path d="M160 108 q-4 34 10 46 q10 8 18 0" fill="none" stroke="#e2e8f0" stroke-width="12" stroke-linecap="round"/>
+        <!-- eyes -->
+        <circle cx="144" cy="92" r="5" fill="#1e293b"/>
+        <circle cx="176" cy="92" r="5" fill="#1e293b"/>
+        <circle cx="146" cy="90" r="1.6" fill="#fff"/>
+        <circle cx="178" cy="90" r="1.6" fill="#fff"/>
+        <!-- feet with music notes -->
+        <ellipse cx="126" cy="198" rx="18" ry="12" fill="#cbd5e1"/>
+        <ellipse cx="194" cy="198" rx="18" ry="12" fill="#cbd5e1"/>
+        <text x="52" y="70" font-size="20" fill="#be5a83">♪</text>
+        <text x="252" y="60" font-size="24" fill="#be5a83">♫</text>
+        <text x="262" y="100" font-size="16" fill="#f472b6">♪</text>
+      </svg>
+      <figcaption class="art-caption">صورة توضيحية مولّدة وليست صورة المنتج الفعلي</figcaption>
+    </div>
+  </figure>
+</header>
+
 <main class="wrap">
 
-<div class="store-line">ألعاب أطفال · Baby GUND — يُباع على Amazon</div>
-<h1>Animated Flappy the Elephant</h1>
-<div class="price">$40</div>
-<div class="price-note">السعر كما يظهر على موقع GUND الرسمي وقت إعداد النموذج · متوفر أيضاً على Amazon</div>
-<h2>المواصفات كما وردت في صفحة المنتج على موقع GUND</h2>
-<ul class="facts">
-  <li>فيل قطيفة رمادي متحرك بطول 12 إنش</li>
-  <li>ضغطة على القدم اليسرى: يلعب الغميضة خلف أذنيه الكبيرتين</li>
-  <li>ضغطة على القدم اليمنى: يغني بصوت طفل وأذناه تخفقان مع الإيقاع</li>
-  <li>ضغطة مطولة 3 ثوانٍ على أي قدم: ضبط مستوى الصوت</li>
-  <li>تفاصيل مطرّزة، تنظيف سطحي، مناسب من عمر 6 أشهر فما فوق</li>
-</ul>
-<div class="cta-row">
+<section>
+  <h2>تلات أوضاع تفاعلية</h2>
+  <p class="section-sub">كما وردت في صفحة المنتج على موقع GUND — جرّب التنقل بينهم:</p>
+  <div data-tabs>
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="tab-peek">الغميضة</button>
+      <button class="tab-btn" data-tab="tab-sing">الأغنية</button>
+      <button class="tab-btn" data-tab="tab-vol">ضبط الصوت</button>
+    </div>
+    <div class="tab-panel active" id="tab-peek">
+      <h3>ضغطة على القدم اليسرى</h3>
+      <p>فلابي بيلعب الغميضة مع طفلك، بيختبئ ورا أذنيه الكبيرتين ويطلع يفاجئه.</p>
+    </div>
+    <div class="tab-panel" id="tab-sing">
+      <h3>ضغطة على القدم اليمنى</h3>
+      <p>بيغني بصوت طفل، وأذناه بتخفق مع إيقاع الأغنية.</p>
+    </div>
+    <div class="tab-panel" id="tab-vol">
+      <h3>ضغطة مطولة 3 ثوانٍ على أي قدم</h3>
+      <p>بتضبط مستوى الصوت على الدرجة اللي بتناسبك.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>هدية أولى ما بتتنسى</h2>
+  <div class="pitch-grid">
+    <div class="pitch-card">
+      <div class="ic">👶</div>
+      <h3>من عمر 6 أشهر</h3>
+      <p>مناسب للأطفال من عمر 6 أشهر فما فوق، وتفاصيله مطرّزة بدون قطع صغيرة بارزة.</p>
+    </div>
+    <div class="pitch-card">
+      <div class="ic">🧸</div>
+      <h3>حجم محضون</h3>
+      <p>بطول 12 إنش، حجم مناسب لحضن طفل صغير.</p>
+    </div>
+    <div class="pitch-card">
+      <div class="ic">🧼</div>
+      <h3>سهل التنظيف</h3>
+      <p>تنظيف سطحي بسيط بيخليه جاهز للعب كل يوم.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="facts-panel">
+    <span class="src-tag">المواصفات كما وردت في صفحة المنتج على موقع GUND</span>
+    <ul class="facts">
+      <li>فيل قطيفة رمادي متحرك بطول 12 إنش</li>
+      <li>ضغطة على القدم اليسرى: يلعب الغميضة خلف أذنيه الكبيرتين</li>
+      <li>ضغطة على القدم اليمنى: يغني بصوت طفل وأذناه تخفقان مع الإيقاع</li>
+      <li>ضغطة مطولة 3 ثوانٍ على أي قدم: ضبط مستوى الصوت</li>
+      <li>تفاصيل مطرّزة، تنظيف سطحي، مناسب من عمر 6 أشهر فما فوق</li>
+    </ul>
+  </div>
+</section>
+
+<section class="cta-band">
+  <h2>خلّي فلابي يغني لبيتكم</h2>
+  <p>هاي نسخة عرض تجريبية. الزر تحت بيوضح مكان زر الطلب بالنسخة الحقيقية.</p>
   <button class="btn" data-modal-open="#demo-modal">زر طلب تجريبي</button>
-  <a class="btn secondary" href="https://gund.com/products/animated-flappy-the-elephant" target="_blank" rel="noopener">صفحة المنتج على GUND</a>
-</div>
+</section>
 
 </main>
+
 <footer>
   صفحة هبوط تجريبية لعرض خدمة التصميم · لا يتم إرسال أي طلب أو دفع من هذه الصفحة · المنتج الحقيقي: <a href="https://gund.com/products/animated-flappy-the-elephant" target="_blank" rel="noopener">Flappy على موقع GUND الرسمي</a> · يُباع أيضاً على Amazon
 </footer>
+
 <div class="modal" id="demo-modal">
   <div class="modal-card">
     <h3>نموذج تجريبي فقط</h3>
