@@ -3,38 +3,114 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>التيشيرت | نموذج صفحة هبوط</title>
+<title>The Great Wave off Kanagawa — تيشيرت | نموذج صفحة هبوط</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
-<body>
+<body class="theme-tee">
 <nav class="nav">
-  <span class="brand">صفحات هبوط</span>
+  <a class="brand" href="../index.html">صفحات هبوط</a>
   <div class="links"></div>
 </nav>
-<span class="badge">نموذج تجريبي</span>
+<div class="badge-row"><span class="badge">نموذج تجريبي</span></div>
+
+<header class="hero">
+  <div class="hero-text">
+    <span class="store-line">Redbubble · تصميم CUBATSHIRT</span>
+    <h1>The Great Wave off Kanagawa</h1>
+    <p class="lede">أشهر موجة بتاريخ الفن، مطبوعة على تيشيرتك اليومي.</p>
+    <div class="price-box">
+      <span class="price">يختلف حسب المقاس</span>
+      <span class="price-note">السعر يظهر على صفحة المنتج في Redbubble بعد اختيار المقاس واللون</span>
+    </div>
+    <div class="cta-row">
+      <button class="btn" data-modal-open="#demo-modal">زر طلب تجريبي</button>
+      <a class="btn ghost" href="https://www.redbubble.com/i/t-shirt/The-great-wave-off-kanagawa-by-CUBATSHIRT/153407336/lrcw" target="_blank" rel="noopener">صفحة المنتج على Redbubble</a>
+    </div>
+  </div>
+  <figure class="hero-art">
+    <div class="art-frame">
+      <svg viewBox="0 0 320 240" role="img" aria-label="رسم توضيحي لتيشيرت بطبعة موجة">
+        <rect width="320" height="240" rx="12" fill="#e0f2fe"/>
+        <!-- shirt -->
+        <g>
+          <path id="tee-shirt-fill" fill="#ffffff" stroke="#94a3b8" stroke-width="2"
+            d="M118 40 L92 52 L66 96 L92 110 L100 92 L100 200 L220 200 L220 92 L228 110 L254 96 L228 52 L202 40 Q185 58 160 58 Q135 58 118 40 Z"/>
+          <!-- stylized wave print -->
+          <g transform="translate(118,95)">
+            <path d="M6 60 Q26 18 52 34 Q66 42 60 58 Q56 46 44 46 Q30 46 26 60 Z" fill="#0369a1"/>
+            <path d="M0 66 Q20 30 48 40 Q40 52 22 56 Q44 58 54 48 Q62 62 44 70 L10 74 Z" fill="#0ea5e9"/>
+            <path d="M52 34 Q58 22 50 16 Q62 20 62 32" fill="#0369a1"/>
+            <circle cx="70" cy="30" r="3" fill="#7dd3fc"/>
+            <circle cx="76" cy="42" r="2.2" fill="#7dd3fc"/>
+            <path d="M14 78 q14 -6 28 0 q14 6 28 0" stroke="#38bdf8" stroke-width="3" fill="none" stroke-linecap="round"/>
+          </g>
+        </g>
+      </svg>
+      <figcaption class="art-caption">صورة توضيحية مولّدة وليست صورة المنتج الفعلي</figcaption>
+    </div>
+  </figure>
+</header>
+
 <main class="wrap">
 
-<div class="store-line">Redbubble · تصميم CUBATSHIRT</div>
-<h1>The Great Wave off Kanagawa — تيشيرت</h1>
-<div class="price">يختلف حسب المقاس</div>
-<div class="price-note">السعر يظهر على صفحة المنتج في Redbubble بعد اختيار المقاس واللون</div>
-<h2>المواصفات كما وردت في صفحة المنتج</h2>
-<ul class="facts">
-  <li>تيشيرت بطبعة لوحة «الموجة العظيمة قبالة كاناغاوا»</li>
-  <li>التصميم من متجر CUBATSHIRT على Redbubble</li>
-  <li>خيارات مقاسات وألوان متعددة على صفحة المنتج</li>
-</ul>
-<div class="cta-row">
+<section>
+  <h2>اختر لونك</h2>
+  <p class="section-sub">التيشيرت معروض على صفحة المنتج باللونين الأبيض والأسود — جرّبهم على الرسم التوضيحي:</p>
+  <div class="swatches" data-swatches>
+    <button class="swatch active" data-color="#ffffff" data-name="أبيض" style="background:#fff" aria-label="أبيض"></button>
+    <button class="swatch" data-color="#111827" data-name="أسود" style="background:#111827" aria-label="أسود"></button>
+    <span class="swatch-label">أبيض</span>
+  </div>
+</section>
+
+<section>
+  <h2>ليش هاد التصميم بالذات؟</h2>
+  <div class="pitch-grid">
+    <div class="pitch-card">
+      <div class="ic">🌊</div>
+      <h3>لوحة يعرفها الكل</h3>
+      <p>«الموجة العظيمة قبالة كاناغاوا» من أشهر اللوحات بالعالم، تصميم بيلفت النظر فوراً.</p>
+    </div>
+    <div class="pitch-card">
+      <div class="ic">🎨</div>
+      <h3>تصميم مستقل</h3>
+      <p>التصميم من متجر CUBATSHIRT على Redbubble، منصة بتطبع وتشحن عند الطلب.</p>
+    </div>
+    <div class="pitch-card">
+      <div class="ic">📏</div>
+      <h3>مقاسات متعددة</h3>
+      <p>خيارات مقاسات وألوان متعددة على صفحة المنتج، والسعر بيتحدد بعد اختيار المقاس.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="facts-panel">
+    <span class="src-tag">المواصفات كما وردت في صفحة المنتج</span>
+    <ul class="facts">
+      <li>تيشيرت بطبعة لوحة «الموجة العظيمة قبالة كاناغاوا»</li>
+      <li>التصميم من متجر CUBATSHIRT على Redbubble</li>
+      <li>متوفر باللونين الأبيض والأسود، وبخيارات مقاسات متعددة على صفحة المنتج</li>
+      <li>السعر يظهر على صفحة المنتج بعد اختيار المقاس واللون</li>
+    </ul>
+  </div>
+</section>
+
+<section class="cta-band">
+  <h2>لبّس الموجة</h2>
+  <p>هاي نسخة عرض تجريبية. الزر تحت بيوضح مكان زر الطلب بالنسخة الحقيقية.</p>
   <button class="btn" data-modal-open="#demo-modal">زر طلب تجريبي</button>
-  <a class="btn secondary" href="https://www.redbubble.com/i/t-shirt/The-great-wave-off-kanagawa-by-CUBATSHIRT/153407336/lrcw" target="_blank" rel="noopener">صفحة المنتج على Redbubble</a>
-</div>
+</section>
 
 </main>
+
 <footer>
   صفحة هبوط تجريبية لعرض خدمة التصميم · لا يتم إرسال أي طلب أو دفع من هذه الصفحة · المنتج الحقيقي: <a href="https://www.redbubble.com/i/t-shirt/The-great-wave-off-kanagawa-by-CUBATSHIRT/153407336/lrcw" target="_blank" rel="noopener">التيشيرت على Redbubble</a>
 </footer>
+
 <div class="modal" id="demo-modal">
   <div class="modal-card">
     <h3>نموذج تجريبي فقط</h3>
