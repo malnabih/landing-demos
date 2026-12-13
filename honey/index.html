@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hot Honey Flight — Nate's Nectar | نموذج صفحة هبوط</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+  /* ===== honey realism layer ===== */
+  .hero-photo{
+    background:var(--card);border:1px solid var(--line);border-radius:20px;
+    padding:14px;box-shadow:0 12px 34px rgba(69,26,3,.14);
+  }
+  .hero-photo img{width:100%;border-radius:14px;aspect-ratio:1/1;object-fit:cover}
+  .photo-credit{
+    margin-top:9px;font-size:11.5px;color:var(--muted);text-align:center;font-weight:700;
+  }
+  .photo-credit a{color:var(--accent)}
+  .hero-rating{
+    display:inline-flex;align-items:center;gap:8px;margin-bottom:16px;
+    background:var(--card);border:1px solid var(--line);border-radius:999px;
+    padding:6px 14px;font-size:13px;font-weight:800;color:var(--deep);
+    box-shadow:0 1px 3px rgba(0,0,0,.06);
+  }
+  .hero-rating .stars{font-size:15px;letter-spacing:1px}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .gallery figure{
+    margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;
+    overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);
+  }
+  .gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .25s ease}
+  .gallery figure:hover img{transform:scale(1.04)}
+  .gallery figcaption{font-size:11.5px;color:var(--muted);font-weight:700;padding:8px 10px;text-align:center}
+  .use-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+  .use-card{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;
+    box-shadow:0 1px 3px rgba(0,0,0,.05);
+  }
+  .use-card h3{font-size:15.5px;font-weight:800;margin-bottom:6px;color:var(--deep)}
+  .use-card h3 .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:26px;height:26px;border-radius:50%;background:var(--tint);color:var(--accent);
+    font-size:13px;margin-inline-end:8px;
+  }
+  .use-card p{font-size:13.5px;color:var(--muted)}
+  .review-panel{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;
+  }
+  .review-stat{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;text-align:center;
+    box-shadow:0 1px 3px rgba(0,0,0,.05);
+  }
+  .review-stat .big{font-size:30px;font-weight:800;color:var(--accent);line-height:1.2}
+  .review-stat .lbl{font-size:13px;color:var(--muted);font-weight:700}
+  .review-note{
+    margin-top:14px;background:var(--tint);border:1px dashed var(--accent-2);
+    border-radius:14px;padding:14px 18px;font-size:13.5px;color:var(--deep);font-weight:700;
+  }
+  details.faq{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:0;margin-bottom:10px;box-shadow:0 1px 3px rgba(0,0,0,.04);
+  }
+  details.faq summary{
+    cursor:pointer;list-style:none;font-weight:800;font-size:15px;padding:16px 20px;
+    display:flex;justify-content:space-between;align-items:center;gap:10px;
+  }
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{
+    content:"+";font-size:20px;color:var(--accent);font-weight:800;flex-shrink:0;
+    transition:transform .15s ease;
+  }
+  details.faq[open] summary::after{transform:rotate(45deg)}
+  details.faq p{padding:0 20px 16px;font-size:14px;color:var(--muted)}
+  .ship-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+  .ship-card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;
+    display:flex;gap:12px;align-items:flex-start;box-shadow:0 1px 3px rgba(0,0,0,.05);
+  }
+  .ship-card .ic{font-size:20px;line-height:1.4}
+  .ship-card h3{font-size:14.5px;font-weight:800;color:var(--deep);margin-bottom:2px}
+  .ship-card p{font-size:12.5px;color:var(--muted)}
+  @media (max-width:760px){
+    .gallery{grid-template-columns:repeat(3,1fr);gap:8px}
+    .gallery figcaption{font-size:10.5px}
+  }
+  @media (max-width:400px){
+    .hero-rating{font-size:12px}
+  }
+</style>
+</head>
+<body class="theme-honey">
+<nav class="nav">
+  <a class="brand" href="../index.html">صفحات هبوط</a>
+  <div class="links"></div>
+</nav>
+<div class="badge-row"><span class="badge">نموذج تجريبي</span></div>
+
+<header class="hero">
+  <div class="hero-text">
+    <span class="store-line">Etsy · متجر Nate's Nectar</span>
+    <h1>Hot Honey Flight</h1>
+    <div class="hero-rating"><span class="stars">★★★★★</span> 5.0 · تقييم المنتج على Etsy</div>
+    <p class="lede">مش قادر تقرر أي عسل حار هو المفضل عندك؟ جرّبهم كلهم. خمس برطمانات سعة 3 أونصات بتاخذك برحلة كاملة من المدخّن الخفيف للحرارة الحقيقية.</p>
+    <div class="price-box">
+      <span class="price">$25</span>
+      <span class="price-note">السعر كما يظهر على صفحة المنتج في Etsy وقت إعداد النموذج</span>
+    </div>
+    <div class="cta-row">
+      <button class="btn" data-modal-open="#demo-modal">زر طلب تجريبي</button>
+      <a class="btn ghost" href="https://www.etsy.com/listing/4488600016/" target="_blank" rel="noopener">صفحة المنتج على Etsy</a>
+    </div>
+  </div>
+  <figure class="hero-art">
+    <div class="hero-photo">
+      <img src="https://i.etsystatic.com/19292393/r/il/62b06d/7960365213/il_794xN.7960365213_1tdq.jpg"
+           alt="علبة Hot Honey Flight وبداخلها خمس برطمانات عسل حار">
+      <figcaption class="photo-credit">الصورة من <a href="https://www.etsy.com/listing/4488600016/" target="_blank" rel="noopener">صفحة المنتج الرسمية على Etsy</a></figcaption>
+    </div>
+  </figure>
+</header>
+
+<main class="wrap">
+
+<section>
+  <h2>شو بتوصلك بالضبط؟</h2>
+  <p class="section-sub">علبة هدايا وحدة فيها خمس برطمانات، سعة 3 أونصات للبرطمان، بثلاث درجات حرارة</p>
+  <div class="heat">
+    <div class="heat-card">
+      <h3>Smoked Honey</h3>
+      <div class="heat-dots"><i class="on"></i><i></i><i></i></div>
+      <p>برطمان واحد · خفيف · فلفل شيبوتلي مدخّن. دفء ونكهة مدخّنة مع حرارة لطيفة.</p>
+    </div>
+    <div class="heat-card">
+      <h3>Buzzin' Hot Honey</h3>
+      <div class="heat-dots"><i class="on"></i><i class="on"></i><i></i></div>
+      <p>برطمانان · حرارة وسط · فلفل الجوست. عسلك الحار اليومي على الطاولة.</p>
+    </div>
+    <div class="heat-card">
+      <h3>Stingin' Hot Honey</h3>
+      <div class="heat-dots"><i class="on"></i><i class="on"></i><i class="on"></i></div>
+      <p>برطمانان · الأشد حرارة بالمجموعة · فلفل الجوست. لما بدك ترفع الحرارة عنجد.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>من المطبخ لطاولة العزومة</h2>
+  <p class="section-sub">صور المنتج كما نشرها البائع على Etsy</p>
+  <div class="gallery">
+    <figure>
+      <img src="https://i.etsystatic.com/19292393/r/il/e8b263/7912412062/il_794xN.7912412062_ma2s.jpg" alt="ظهر علبة المجموعة مع المكونات وجدول القيم الغذائية">
+      <figcaption>المكونات والقيم الغذائية على العلبة</figcaption>
+    </figure>
+    <figure>
+      <img src="https://i.etsystatic.com/19292393/r/il/f22d62/7912413124/il_794xN.7912413124_eugg.jpg" alt="علبة Hot Honey Flight بزاوية مائلة على طاولة بجانب ديكور">
+      <figcaption>جاهزة للإهداء من لحظة وصولها</figcaption>
+    </figure>
+    <figure>
+      <img src="https://i.etsystatic.com/19292393/r/il/fa73df/7912412550/il_794xN.7912412550_ocf0.jpg" alt="علبة Hot Honey Flight على لوح خشبي">
+      <figcaption>خمس برطمانات بعلبة أنيقة واحدة</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section>
+  <h2>كيف تستمتع بالمجموعة؟</h2>
+  <p class="section-sub">أفكار التقديم كما يقترحها البائع في وصف المنتج</p>
+  <div class="use-grid">
+    <div class="use-card">
+      <h3><span class="n">١</span>تذوّق جنب لجنب</h3>
+      <p>صفّ الدرجات من الخفيف للحار وجرّبها على بيتزا أو كراكرز أو دجاج، وقارن بينها نكهة بنكهة.</p>
+    </div>
+    <div class="use-card">
+      <h3><span class="n">٢</span>المدخّن للشوي</h3>
+      <p>Smoked على اللحوم المشوية والخضار المحمّصة، حيث الدفء المدخّن بيلمع.</p>
+    </div>
+    <div class="use-card">
+      <h3><span class="n">٣</span>Buzzin' عالطاولة</h3>
+      <p>خلّيه عسلك الحار اليومي: بيتزا، فطور، جبن، أي طبق بده لسعة.</p>
+    </div>
+    <div class="use-card">
+      <h3><span class="n">٤</span>Stingin' للجادّين</h3>
+      <p>احتفظ فيه للحظات اللي بدك فيها حرارة حقيقية بفلفل الجوست.</p>
+    </div>
+    <div class="use-card">
+      <h3><span class="n">٥</span>نجم العزومة</h3>
+      <p>حطّ المجموعة كاملة عالطاولة بالحفلة أو الشوي وخلي كل واحد يلاقي درجته.</p>
+    </div>
+    <div class="use-card">
+      <h3><span class="n">٦</span>حجم مثالي للتجربة</h3>
+      <p>برطمانات الـ 3 أونصات بتخليك تجرب العسل الحار بوصفاتك قبل ما تلتزم بعبوة كبيرة.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>هدية بتولّع الحماس</h2>
+  <p class="section-sub">من أنجح هدايا المتجر، حسب وصف البائع</p>
+  <div class="pitch-grid">
+    <div class="pitch-card">
+      <div class="ic">🎁</div>
+      <h3>لكل مناسبة</h3>
+      <p>أعياد ميلاد، أعياد موسمية، موسم الشوي، عيد الأب، وهدايا البيت الجديد. لأي حدا بيحط صوص حار على كل شي.</p>
+    </div>
+    <div class="pitch-card">
+      <div class="ic">🍯</div>
+      <h3>قصة كاملة بعلبة</h3>
+      <p>خمس برطمانات بمدى حرارة متدرج بتخلي الاستكشاف ممتع والمشاركة سهلة، أكثر بكثير من برطمان عادي واحد.</p>
+    </div>
+    <div class="pitch-card">
+      <div class="ic">🐝</div>
+      <h3>كمّل الهدية</h3>
+      <p>البائع يقترح إرفاقها بعبوة عسل خام أو برطمان عسل كريمي من نفس المتجر لهدية Nate's Nectar متكاملة.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>شو بيحكوا المشترين؟</h2>
+  <p class="section-sub">التقييمات كما تظهر على صفحة المنتج والمتجر على Etsy</p>
+  <div class="review-panel">
+    <div class="review-stat">
+      <div class="big">5.0 ★</div>
+      <div class="lbl">متوسط تقييم المنتج (تقييم واحد منشور)</div>
+    </div>
+    <div class="review-stat">
+      <div class="big">5.0 ★</div>
+      <div class="lbl">تقييم متجر NatesNectar من حوالي ألف تقييم</div>
+    </div>
+    <div class="review-stat">
+      <div class="big">5,600+</div>
+      <div class="lbl">عملية بيع للمتجر على Etsy</div>
+    </div>
+  </div>
+  <div class="review-note">
+    المشتري اللي قيّم المنتج اشتراه هدية لزوجه: عجبته كل النكهات، والشحنة وصلت بأقل من أسبوع، ونوّه أنه رح يشتري مرة تانية. (ملخّص لموضوع التقييم المنشور على صفحة المنتج، وليس اقتباساً.)
+  </div>
+</section>
+
+<section>
+  <div class="facts-panel">
+    <span class="src-tag">المواصفات كما وردت في صفحة المنتج</span>
+    <ul class="facts">
+      <li>خمس برطمانات سعة 3 أونصات للواحد: 2 Buzzin' (فلفل جوست، حرارة وسط) + 2 Stingin' (فلفل جوست، الأشد حرارة) + 1 Smoked (فلفل شيبوتلي، خفيف)</li>
+      <li>كل الأصناف مصنوعة من عسل حقيقي وفلفل حقيقي: بلا حرارة صناعية، بلا مستخلصات، بلا مواد حافظة</li>
+      <li>المكونات المدموغة على العلبة: عسل، نكهات طبيعية، وفلفل (شيبوتلي أو جوست حسب الصنف)</li>
+      <li>يُخزّن بحرارة الغرفة، ومدة صلاحيته سنتان</li>
+      <li>إنتاج وتعبئة Nate's Nectar, LLC في ديغراف، أوهايو، الولايات المتحدة</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>أسئلة بتتكرر</h2>
+  <p class="section-sub">الإجابات من قسم الأسئلة الشائعة في وصف المنتج نفسه</p>
+  <details class="faq">
+    <summary>أي عسل هو الأخف حرارة؟</summary>
+    <p>Smoked Honey هو الأخف: فلفل شيبوتلي يعطي نكهة دافئة ومدخّنة مع حرارة لطيفة.</p>
+  </details>
+  <details class="faq">
+    <summary>وأيّه الأشد حرارة؟</summary>
+    <p>Stingin' Hot Honey هو الأشد حرارة عندهم، مصنوع بفلفل الجوست لحرارة جدّية.</p>
+  </details>
+  <details class="faq">
+    <summary>بقدر أختار الأصناف اللي بالعلبة؟</summary>
+    <p>لا، المجموعة ثابتة: 2 Buzzin' و2 Stingin' و1 Smoked، وهيك بتغطي مدى الحرارة كامل للمقارنة.</p>
+  </details>
+  <details class="faq">
+    <summary>بتلائم كهدية؟</summary>
+    <p>من أنجح هدايا المتجر: شكل الخمس برطمانات بيخلي التذوق والمشاركة ممتعين، وبتناسب أي حدا بيستمتع بالأكل الحار.</p>
+  </details>
+</section>
+
+<section>
+  <h2>الشحن والإرجاع</h2>
+  <p class="section-sub">سياسة البائع كما تنشرها صفحة المنتج</p>
+  <div class="ship-grid">
+    <div class="ship-card">
+      <div class="ic">📦</div>
+      <div>
+        <h3>يُشحن خلال 1-2 يوم عمل</h3>
+        <p>تجهيز سريع من المتجر بعد الطلب</p>
+      </div>
+    </div>
+    <div class="ship-card">
+      <div class="ic">🇺🇸</div>
+      <div>
+        <h3>يشحن من الولايات المتحدة</h3>
+        <p>بلد الشحن المصرّح به على صفحة المنتج</p>
+      </div>
+    </div>
+    <div class="ship-card">
+      <div class="ic">↩️</div>
+      <div>
+        <h3>بلا إرجاع أو استبدال</h3>
+        <p>البائع لا يقبل الإرجاع أو الاستبدال على هذا المنتج</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <h2>جاهز للرحلة من الخفيف للنار؟</h2>
+  <p>هاي نسخة عرض تجريبية. الزر تحت بيوضح مكان زر الطلب بالنسخة الحقيقية.</p>
+  <button class="btn" data-modal-open="#demo-modal">زر طلب تجريبي</button>
+</section>
+
+</main>
+
+<footer>
+  صفحة هبوط تجريبية لعرض خدمة التصميم · لا يتم إرسال أي طلب أو دفع من هذه الصفحة · الصور من صفحة المنتج الرسمية لأغراض العرض التصميمي · المنتج الحقيقي: <a href="https://www.etsy.com/listing/4488600016/" target="_blank" rel="noopener">Hot Honey Flight على Etsy</a>
+</footer>
+
+<div class="modal" id="demo-modal">
+  <div class="modal-card">
+    <h3>نموذج تجريبي فقط</h3>
+    <p>هذا الزر يوضح مكان زر الطلب في النسخة الحقيقية. لا يتم هنا أي طلب أو دفع، والمنتج المعروض منتج حقيقي من متجره الأصلي.</p>
+    <button class="btn" data-modal-close>فهمت</button>
+  </div>
+</div>
+<script src="../assets/products.js"></script>
+<script src="../assets/site.js"></script>
+</body>
+</html>
