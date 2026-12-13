@@ -5,32 +5,90 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>اسم المنتج | نموذج صفحة هبوط</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
+<!-- أنشئ ثيم جديداً في assets/site.css باسم .theme-SLUG أو استعمل ثيماً موجوداً -->
 </head>
-<body>
+<body class="theme-hub"><!-- بدّل إلى theme-SLUG -->
 <nav class="nav">
-  <span class="brand">صفحات هبوط</span>
+  <a class="brand" href="../index.html">صفحات هبوط</a>
   <div class="links"></div>
 </nav>
-<span class="badge">نموذج تجريبي</span>
-<main class="wrap">
-  <div class="store-line">المتجر · الفئة</div>
-  <h1>اسم المنتج كما في صفحة المصدر</h1>
-  <div class="price">$0</div>
-  <div class="price-note">السعر كما يظهر على صفحة المنتج وقت إعداد النموذج</div>
-  <h2>المواصفات كما وردت في صفحة المنتج</h2>
-  <ul class="facts">
-    <li>مواصفة من صفحة المصدر</li>
-  </ul>
-  <div class="cta-row">
-    <button class="btn" data-modal-open="#demo-modal">زر طلب تجريبي</button>
-    <a class="btn secondary" href="https://example.com/المنتج-الحقيقي" target="_blank" rel="noopener">صفحة المنتج الحقيقية</a>
+<div class="badge-row"><span class="badge">نموذج تجريبي</span></div>
+
+<header class="hero">
+  <div class="hero-text">
+    <span class="store-line">المتجر · العلامة التجارية</span>
+    <h1>اسم المنتج كما يظهر على صفحة المصدر</h1>
+    <p class="lede">جملة تسويقية من عندك — مسموحة، لكن لا تخترع أي مواصفة غير منشورة بصفحة المنتج.</p>
+    <div class="price-box">
+      <span class="price">$0.00</span>
+      <span class="price-note">السعر كما يظهر على صفحة المنتج في (المتجر) وقت إعداد النموذج</span>
+    </div>
+    <div class="cta-row">
+      <button class="btn" data-modal-open="#demo-modal">زر طلب تجريبي</button>
+      <a class="btn ghost" href="https://example.com/PRODUCT_URL" target="_blank" rel="noopener">صفحة المنتج على (المتجر)</a>
+    </div>
   </div>
+  <figure class="hero-art">
+    <div class="art-frame">
+      <!-- رسم SVG توضيحي مولّد، لا تستخدم صورة المنتج الحقيقية -->
+      <svg viewBox="0 0 320 240" role="img" aria-label="رسم توضيحي">
+        <rect width="320" height="240" rx="12" fill="#f1f5f9"/>
+        <rect x="110" y="70" width="100" height="100" rx="14" fill="#cbd5e1"/>
+      </svg>
+      <figcaption class="art-caption">صورة توضيحية مولّدة وليست صورة المنتج الفعلي</figcaption>
+    </div>
+  </figure>
+</header>
+
+<main class="wrap">
+
+<section>
+  <h2>ليش بيعجب العميل؟</h2>
+  <div class="pitch-grid">
+    <div class="pitch-card">
+      <div class="ic">✨</div>
+      <h3>نقطة بيع أولى</h3>
+      <p>صياغة تسويقية مبنية على مواصفة منشورة بصفحة المنتج.</p>
+    </div>
+    <div class="pitch-card">
+      <div class="ic">💪</div>
+      <h3>نقطة بيع ثانية</h3>
+      <p>صياغة تسويقية مبنية على مواصفة منشورة بصفحة المنتج.</p>
+    </div>
+    <div class="pitch-card">
+      <div class="ic">🎯</div>
+      <h3>نقطة بيع ثالثة</h3>
+      <p>صياغة تسويقية مبنية على مواصفة منشورة بصفحة المنتج.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="facts-panel">
+    <span class="src-tag">المواصفات كما وردت في صفحة المنتج</span>
+    <ul class="facts">
+      <li>مواصفة منقولة حرفياً من صفحة المنتج</li>
+      <li>مواصفة منقولة حرفياً من صفحة المنتج</li>
+      <li>مواصفة منقولة حرفياً من صفحة المنتج</li>
+    </ul>
+  </div>
+</section>
+
+<section class="cta-band">
+  <h2>دعوة أخيرة للطلب</h2>
+  <p>هاي نسخة عرض تجريبية. الزر تحت بيوضح مكان زر الطلب بالنسخة الحقيقية.</p>
+  <button class="btn" data-modal-open="#demo-modal">زر طلب تجريبي</button>
+</section>
+
 </main>
+
 <footer>
-  صفحة هبوط تجريبية لعرض خدمة التصميم · لا يتم إرسال أي طلب أو دفع من هذه الصفحة · المنتج الحقيقي: <a href="https://example.com/المنتج-الحقيقي" target="_blank" rel="noopener">رابط صفحة المصدر</a>
+  صفحة هبوط تجريبية لعرض خدمة التصميم · لا يتم إرسال أي طلب أو دفع من هذه الصفحة · المنتج الحقيقي: <a href="https://example.com/PRODUCT_URL" target="_blank" rel="noopener">اسم المنتج على (المتجر)</a>
 </footer>
+
 <div class="modal" id="demo-modal">
   <div class="modal-card">
     <h3>نموذج تجريبي فقط</h3>
