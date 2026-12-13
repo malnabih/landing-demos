@@ -3,40 +3,137 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>تنظيف البيانات | نموذج صفحة هبوط</title>
+<title>خدمة تنظيف ملفات Excel وCSV | نموذج صفحة هبوط</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
-<body>
+<body class="theme-services">
 <nav class="nav">
-  <span class="brand">صفحات هبوط</span>
+  <a class="brand" href="../index.html">صفحات هبوط</a>
   <div class="links"></div>
 </nav>
-<span class="badge">نموذج تجريبي</span>
+<div class="badge-row"><span class="badge">نموذج تجريبي</span></div>
+
+<header class="hero">
+  <div class="hero-text">
+    <span class="store-line">خدمة رقمية · Excel / CSV</span>
+    <h1>ملفاتك المبوّبة، جاهزة للشغل</h1>
+    <p class="lede">بتبعت ملف Excel أو CSV مكرّخ، وبسترجعلك ملف نضيف، مرتب، وجاهز للاستخدام أو الاستيراد.</p>
+    <div class="price-box">
+      <span class="price">اطلب عرض سعر</span>
+      <span class="price-note">السعر بيتحدد حسب حجم الملف وحالة البيانات فيه</span>
+    </div>
+    <div class="cta-row">
+      <button class="btn" data-modal-open="#demo-modal">زر تجريبي لطلب عرض سعر</button>
+    </div>
+  </div>
+  <figure class="hero-art">
+    <div class="art-frame">
+      <svg viewBox="0 0 320 240" role="img" aria-label="رسم توضيحي لجدول بيانات نظيف">
+        <rect width="320" height="240" rx="12" fill="#d1fae5"/>
+        <g>
+          <rect x="60" y="40" width="200" height="160" rx="10" fill="#ffffff" stroke="#a7f3d0" stroke-width="2"/>
+          <rect x="60" y="40" width="200" height="34" rx="10" fill="#047857"/>
+          <circle cx="80" cy="57" r="5" fill="#a7f3d0"/>
+          <rect x="96" y="52" width="70" height="9" rx="4.5" fill="#a7f3d0"/>
+          <g stroke="#e5e7eb" stroke-width="1.5">
+            <line x1="60" y1="106" x2="260" y2="106"/>
+            <line x1="60" y1="138" x2="260" y2="138"/>
+            <line x1="60" y1="170" x2="260" y2="170"/>
+            <line x1="127" y1="74" x2="127" y2="200"/>
+            <line x1="193" y1="74" x2="193" y2="200"/>
+          </g>
+          <g fill="#6ee7b7">
+            <rect x="72" y="86" width="44" height="8" rx="4"/>
+            <rect x="139" y="86" width="44" height="8" rx="4"/>
+            <rect x="72" y="118" width="44" height="8" rx="4"/>
+            <rect x="139" y="118" width="44" height="8" rx="4"/>
+            <rect x="205" y="118" width="44" height="8" rx="4"/>
+            <rect x="72" y="150" width="44" height="8" rx="4"/>
+            <rect x="205" y="150" width="44" height="8" rx="4"/>
+            <rect x="139" y="182" width="44" height="8" rx="4"/>
+          </g>
+          <g stroke="#047857" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M205 90 l5 6 l9 -11"/>
+            <path d="M138 154 l5 6 l9 -11"/>
+          </g>
+        </g>
+        <circle cx="268" cy="52" r="16" fill="#10b981"/>
+        <path d="M260 52 l6 7 l11 -13" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <figcaption class="art-caption">صورة توضيحية مولّدة وليست صورة من ملف فعلي</figcaption>
+    </div>
+  </figure>
+</header>
+
 <main class="wrap">
 
-<div class="store-line">خدمة رقمية · Excel / CSV</div>
-<h1>خدمة تنظيف وتجهيز ملفات Excel وCSV</h1>
-<h2>ماذا تتضمن الخدمة</h2>
-<ul class="facts">
-  <li>إزالة الصفوف المكررة والقيم الفارغة</li>
-  <li>توحيد تنسيق التواريخ والأرقام والنصوص</li>
-  <li>تصحيح الأخطاء الإملائية المتكررة وتنظيم الأعمدة</li>
-  <li>تسليم ملف جاهز للاستخدام أو الاستيراد</li>
-</ul>
-<div class="cta-row">
+<section>
+  <h2>قبل وبعد</h2>
+  <p class="section-sub">مثال توضيحي على نوع المشاكل اللي بتنحل:</p>
+  <div class="ba">
+    <div class="ba-col before">
+      <h3>قبل</h3>
+      <div class="ba-row">Ahmed &nbsp;ahmad@mail.com &nbsp;2024/3/1</div>
+      <div class="ba-row">ahmed &nbsp;ahmad@mail.com &nbsp;01-03-2024</div>
+      <div class="ba-row">أحمد &nbsp;(فارغ) &nbsp;March 1, 2024</div>
+    </div>
+    <div class="ba-col after">
+      <h3>بعد</h3>
+      <div class="ba-row">Ahmed &nbsp;ahmad@mail.com &nbsp;2024-03-01</div>
+      <div class="ba-row">✓ بدون تكرار &nbsp;✓ بدون فراغات &nbsp;✓ تنسيق موحد</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>كيف بتتم الخدمة</h2>
+  <div class="steps">
+    <div class="step">
+      <h3>بتبعت الملف</h3>
+      <p>ملف Excel أو CSV بالحالة اللي هو عليها، مع شرح بسيط لمشكلتك.</p>
+    </div>
+    <div class="step">
+      <h3>بيتم تنظيفه</h3>
+      <p>إزالة التكرار والفراغات، توحيد التنسيقات، وتصحيح الأخطاء المتكررة.</p>
+    </div>
+    <div class="step">
+      <h3>بتستلم ملف جاهز</h3>
+      <p>ملف مرتب وجاهز للاستخدام أو الاستيراد بأي نظام.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="facts-panel">
+    <span class="src-tag">ماذا تتضمن الخدمة</span>
+    <ul class="facts">
+      <li>إزالة الصفوف المكررة والقيم الفارغة</li>
+      <li>توحيد تنسيق التواريخ والأرقام والنصوص</li>
+      <li>تصحيح الأخطاء الإملائية المتكررة وتنظيم الأعمدة</li>
+      <li>تسليم ملف جاهز للاستخدام أو الاستيراد</li>
+    </ul>
+  </div>
+</section>
+
+<section class="cta-band">
+  <h2>ملفك بدو تنظيف؟</h2>
+  <p>هاي نسخة عرض تجريبية. الزر تحت بيوضح مكان زر طلب عرض السعر بالنسخة الحقيقية.</p>
   <button class="btn" data-modal-open="#demo-modal">زر تجريبي لطلب عرض سعر</button>
-</div>
+</section>
 
 </main>
+
 <footer>
-  صفحة هبوط تجريبية لعرض خدمة التصميم · لا يتم إرسال أي طلب أو دفع من هذه الصفحة · المنتج الحقيقي: هذه الصفحة تعرض خدمة صاحب الموقع نفسه
+  صفحة هبوط تجريبية لعرض خدمة التصميم · لا يتم إرسال أي طلب أو دفع من هذه الصفحة · هذه الصفحة تعرض خدمة صاحب الموقع نفسه
 </footer>
+
 <div class="modal" id="demo-modal">
   <div class="modal-card">
     <h3>نموذج تجريبي فقط</h3>
-    <p>هذا الزر يوضح مكان زر الطلب في النسخة الحقيقية. لا يتم هنا أي طلب أو دفع، والمنتج المعروض منتج حقيقي من متجره الأصلي.</p>
+    <p>هذا الزر يوضح مكان زر الطلب في النسخة الحقيقية. لا يتم هنا أي طلب أو دفع من هذه الصفحة.</p>
     <button class="btn" data-modal-close>فهمت</button>
   </div>
 </div>
