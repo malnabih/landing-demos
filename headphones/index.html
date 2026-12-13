@@ -3,39 +3,119 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>السماعات | نموذج صفحة هبوط</title>
+<title>Sony WH-1000XM5 | نموذج صفحة هبوط</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
-<body>
+<body class="theme-headphones">
 <nav class="nav">
-  <span class="brand">صفحات هبوط</span>
+  <a class="brand" href="../index.html">صفحات هبوط</a>
   <div class="links"></div>
 </nav>
-<span class="badge">نموذج تجريبي</span>
+<div class="badge-row"><span class="badge">نموذج تجريبي</span></div>
+
+<header class="hero">
+  <div class="hero-text">
+    <span class="store-line">eBay · Sony</span>
+    <h1>Sony WH-1000XM5</h1>
+    <p class="lede">إلغاء ضوضاء يعزل الدنيا عنك، وبطارية تكمل معك يوم كامل وأكثر.</p>
+    <div class="price-box">
+      <span class="price">$229.88</span>
+      <span class="price-note">السعر كما يظهر على صفحة المنتج في eBay (جديد، لون أسود) وقت إعداد النموذج</span>
+    </div>
+    <div class="cta-row">
+      <button class="btn" data-modal-open="#demo-modal">زر طلب تجريبي</button>
+      <a class="btn ghost" href="https://www.ebay.com/itm/127602359555" target="_blank" rel="noopener">صفحة المنتج على eBay</a>
+    </div>
+  </div>
+  <figure class="hero-art">
+    <div class="art-frame" style="background:#0b1220;border-color:#334155">
+      <svg viewBox="0 0 320 240" role="img" aria-label="رسم توضيحي لسماعات رأس">
+        <defs>
+          <linearGradient id="hpg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#8b5cf6"/>
+          </linearGradient>
+        </defs>
+        <rect width="320" height="240" rx="12" fill="#0b1220"/>
+        <circle cx="160" cy="120" r="86" fill="none" stroke="#312e81" stroke-width="2"/>
+        <circle cx="160" cy="120" r="64" fill="none" stroke="#312e81" stroke-width="1.5"/>
+        <!-- headband -->
+        <path d="M88 148 C88 60 232 60 232 148" fill="none" stroke="url(#hpg)" stroke-width="16" stroke-linecap="round"/>
+        <!-- ear cups -->
+        <rect x="66" y="132" width="44" height="72" rx="20" fill="#1e293b" stroke="#6366f1" stroke-width="3"/>
+        <rect x="210" y="132" width="44" height="72" rx="20" fill="#1e293b" stroke="#6366f1" stroke-width="3"/>
+        <rect x="76" y="146" width="24" height="44" rx="12" fill="#312e81"/>
+        <rect x="220" y="146" width="24" height="44" rx="12" fill="#312e81"/>
+        <!-- sound waves -->
+        <path d="M40 110 q8 10 0 20" stroke="#8b5cf6" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M28 102 q12 18 0 36" stroke="#6366f1" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+        <path d="M280 110 q-8 10 0 20" stroke="#8b5cf6" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M292 102 q-12 18 0 36" stroke="#6366f1" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+      </svg>
+      <figcaption class="art-caption" style="color:#94a3b8">صورة توضيحية مولّدة وليست صورة المنتج الفعلي</figcaption>
+    </div>
+  </figure>
+</header>
+
 <main class="wrap">
 
-<div class="store-line">eBay · Sony</div>
-<h1>Sony WH-1000XM5</h1>
-<div class="price">$229.88</div>
-<div class="price-note">السعر كما يظهر على صفحة المنتج في eBay (جديد، لون أسود) وقت إعداد النموذج</div>
-<h2>المواصفات كما وردت في صفحة المنتج وموقع Sony</h2>
-<ul class="facts">
-  <li>سماعات رأس لاسلكية بخاصية إلغاء الضوضاء (ANC)</li>
-  <li>بطارية حتى 30 ساعة</li>
-  <li>شحن سريع</li>
-  <li>اتصال بجهازين معاً (multipoint)</li>
-</ul>
-<div class="cta-row">
+<section>
+  <div class="chips">
+    <div class="chip">حتى 30 ساعة<small>عمر البطارية</small></div>
+    <div class="chip">إلغاء ضوضاء<small>ANC</small></div>
+    <div class="chip">شحن سريع<small>Quick charging</small></div>
+    <div class="chip">جهازان معاً<small>اتصال multipoint</small></div>
+  </div>
+</section>
+
+<section>
+  <h2>ليش بتفرق معك؟</h2>
+  <p class="section-sub">أربع مواصفات منشورة على صفحة المنتج وموقع Sony، وأثرها على يومك:</p>
+  <div class="pitch-grid">
+    <div class="pitch-card">
+      <div class="ic">🔇</div>
+      <h3>عزل تام عند التركيز</h3>
+      <p>خاصية إلغاء الضوضاء ANC بتشيل عنك ضجة الطريق والمكتب لما بدك تركز.</p>
+    </div>
+    <div class="pitch-card">
+      <div class="ic">🔋</div>
+      <h3>بطارية يوم كامل وأكثر</h3>
+      <p>حتى 30 ساعة تشغيل بشحنة واحدة، ومع الشحن السريع ما بتقف أبداً.</p>
+    </div>
+    <div class="pitch-card">
+      <div class="ic">📱</div>
+      <h3>جهازين بنفس الوقت</h3>
+      <p>اتصال multipoint بيخليك على اللابتوب والموبايل معاً، والتنقل بينهم تلقائي.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="facts-panel">
+    <span class="src-tag">المواصفات كما وردت في صفحة المنتج وموقع Sony الرسمي</span>
+    <ul class="facts">
+      <li>سماعات رأس لاسلكية بخاصية إلغاء الضوضاء (ANC)</li>
+      <li>بطارية حتى 30 ساعة</li>
+      <li>شحن سريع</li>
+      <li>اتصال بجهازين معاً (multipoint)</li>
+    </ul>
+  </div>
+</section>
+
+<section class="cta-band">
+  <h2>اسمع الفرق بنفسك</h2>
+  <p>هاي نسخة عرض تجريبية. الزر تحت بيوضح مكان زر الطلب بالنسخة الحقيقية.</p>
   <button class="btn" data-modal-open="#demo-modal">زر طلب تجريبي</button>
-  <a class="btn secondary" href="https://www.ebay.com/itm/127602359555" target="_blank" rel="noopener">صفحة المنتج على eBay</a>
-</div>
+</section>
 
 </main>
+
 <footer>
   صفحة هبوط تجريبية لعرض خدمة التصميم · لا يتم إرسال أي طلب أو دفع من هذه الصفحة · المنتج الحقيقي: <a href="https://www.ebay.com/itm/127602359555" target="_blank" rel="noopener">Sony WH-1000XM5 على eBay</a>
 </footer>
+
 <div class="modal" id="demo-modal">
   <div class="modal-card">
     <h3>نموذج تجريبي فقط</h3>
